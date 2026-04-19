@@ -15,9 +15,9 @@ export const PRIORITY_LEVELS = {
 };
 
 export const USERS = [
-  'Alex Rivera',
-  'Emma Thompson',
-  'Marcus Chen',
-  'Sophie Laurent',
-  'David Kumar',
+  'Rohit Sharma',
+  'Priya Verma',
+  'Rahul Gupta',
+  'Anjali Srivastava',
+  'Vikram Patel'
 ];
